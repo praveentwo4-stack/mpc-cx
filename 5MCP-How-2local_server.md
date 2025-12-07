@@ -2,16 +2,16 @@
 
 # Contents
 
-1. [Plan of Action](readme-img/#plan-of-action)
-2. [MCP and FastMCP](readme-img/#mcp-and-fastmcp)
-3. [Creating a local Travel Expense Tracker](readme-img/#creating-a-local-travel-expense-tracker)
-  1. [Basic Setup](readme-img/#basic-setup)
-  2. [Creating the MCP server](readme-img/#creating-the-mcp-server)
-    1. [Running in dev mode](readme-img/#running-in-dev-mode)
-    2. [Running in prod mode](readme-img/#running-in-prod-mode)
-  3. [Creating client](readme-img/#creating-client)
-4. [Features of ExpenseTracker](readme-img/#features-of-expensetracker)
-5. [FasetAPI and Fast MCP](readme-img/#fasetapi-and-fast-mcp)
+1. [Plan of Action](#plan-of-action)
+2. [MCP and FastMCP](#mcp-and-fastmcp)
+3. [Creating a local Travel Expense Tracker](#creating-a-local-travel-expense-tracker)
+  1. [Basic Setup](#basic-setup)
+  2. [Creating the MCP server](#creating-the-mcp-server)
+    1. [Running in dev mode](#running-in-dev-mode)
+    2. [Running in prod mode](#running-in-prod-mode)
+  3. [Creating client](#creating-client)
+4. [Features of ExpenseTracker](#features-of-expensetracker)
+5. [FasetAPI and Fast MCP](#fasetapi-and-fast-mcp)
 
 
 # Plan of Action
@@ -65,10 +65,10 @@ Evolution similar to wsgi and flask. Later flask was used.
 
 ![alt text](readme-img/image-186.png)
 
-`pip instsall uv`
-`uv init .`
-`uv add fastmcp`
-`fastmcp version`
+`pip instsall uv`<br>
+`uv init .`<br>
+`uv add fastmcp`<br>
+`fastmcp version`<br>
 
 ## Creating the MCP server
 
